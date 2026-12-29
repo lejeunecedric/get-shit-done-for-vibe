@@ -1,0 +1,21 @@
+# Phase Context
+
+## Goal
+
+{{PHASE_GOAL}}
+
+## Decisions
+
+{{LOCKED_DECISIONS_AND_APPROVAL_SOURCE}}
+
+## Evidence
+
+{{FILES_TESTS_FAILURES_AND_OTHER_EVIDENCE_INSPECTED}}
+
+## Open questions
+
+{{UNRESOLVED_QUESTIONS_OR_NONE}}
+
+## Non-goals
+
+{{EXPLICIT_SCOPE_FENCES}}

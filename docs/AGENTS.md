@@ -1,5 +1,7 @@
 # GSD Agent Reference
 
+> Native Vibe adaptation: see [GSD for Vibe](VIBE.md). The `gsd-vibe` skill uses sequential Vibe tool calls and persistent artifacts instead of the multi-agent roles below. The roles on this page document the legacy GSD runtime, not requirements for `gsd-vibe`.
+
 > Full role cards for 21 primary agents plus concise stubs for 12 advanced/specialized agents (33 shipped agents total). The `agents/` directory and [`docs/INVENTORY.md`](INVENTORY.md) are the authoritative roster; see [Architecture](ARCHITECTURE.md) for context.
 
 ---
